@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+media-vault-ui/node_modules/
+
+# Environment Variables
+.env
+
+#System Files
+.DS_Store
+Thumbs.db

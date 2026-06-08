@@ -1,0 +1,67 @@
+.upload-container {
+    max-width: 500px;
+    margin: 40px auto;
+    padding:  24px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.upload-container h2{
+    margin-top: 0;
+    color: #333;
+}
+
+.upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.input-group input[type="text"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 1rem;
+    font-size: 1rem;
+}
+
+.input-group input[type="file"] {
+    padding: 8px 0;
+}
+
+button {
+    padding: 14px; 
+    background-color: #007bff;
+    color: white; 
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.success-msg { color: #28a745; font-weight: 500;}
+.error-msg { color: #dc3545; font-weight: 500;}

@@ -1,0 +1,17 @@
+.app-container {
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+hr {
+  max-width: 800px;
+  margin: 60px auto;
+  border: none;
+  border-top: 2px solid #e0e0e0;
+}
